@@ -1,0 +1,5 @@
+service: poc-team-a-svc
+
+project:
+  squad: poc-team-a
+  primary_maintainer: jamesdube
